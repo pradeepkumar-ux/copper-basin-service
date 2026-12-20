@@ -1,0 +1,1138 @@
+{
+ "snapshot_date": "2026-12-10",
+ "page": 1,
+ "page_size": 50,
+ "total_pages": 3,
+ "next_page": "/v1/members?page=2",
+ "data": [
+  {
+   "member_key": "SYN-M-975878",
+   "first_name": "Yolanda",
+   "last_name": "Mayfield",
+   "sex": "F",
+   "birth_year": 1953,
+   "preferred_language": "en",
+   "phone": "(612) 555-0158",
+   "care_manager": "Farouk S.",
+   "risk_score": 1.66,
+   "open_gaps": [
+    "COL-E",
+    "BCS-E"
+   ],
+   "last_contact_at": "2026-08-25T17:56:00Z",
+   "last_contact_outcome": "wrong_number",
+   "contact_prefs": {
+    "phone": true,
+    "sms": false,
+    "do_not_contact": false
+   },
+   "enrollment_status": "active"
+  },
+  {
+   "member_key": "SYN-M-713351",
+   "first_name": "Yolanda",
+   "last_name": "Whitcomb",
+   "sex": "M",
+   "birth_year": 1975,
+   "preferred_language": "en",
+   "phone": "(612) 555-0135",
+   "care_manager": "Gomez L.",
+   "risk_score": 2.19,
+   "open_gaps": [
+    "GSD",
+    "COL-E"
+   ],
+   "last_contact_at": "2026-10-21T20:56:00Z",
+   "last_contact_outcome": "reached",
+   "contact_prefs": {
+    "phone": true,
+    "sms": false,
+    "do_not_contact": false
+   },
+   "enrollment_status": "active"
+  },
+  {
+   "member_key": "SYN-M-389286",
+   "first_name": "Thanh",
+   "last_name": "Bautista",
+   "sex": "F",
+   "birth_year": 1967,
+   "preferred_language": "en",
+   "phone": "(612) 555-0188",
+   "care_manager": "Ito M.",
+   "risk_score": 2.75,
+   "open_gaps": [
+    "BCS-E",
+    "COL-E",
+    "GSD"
+   ],
+   "last_contact_at": "2026-09-06T15:53:00Z",
+   "last_contact_outcome": "reached",
+   "contact_prefs": {
+    "phone": true,
+    "sms": false,
+    "do_not_contact": false
+   },
+   "enrollment_status": "deceased"
+  },
+  {
+   "member_key": "SYN-M-799164",
+   "first_name": "Curtis",
+   "last_name": "Montalvo",
+   "sex": "F",
+   "birth_year": 1953,
+   "preferred_language": "en",
+   "phone": "(612) 555-0129",
+   "care_manager": "Gomez L.",
+   "risk_score": 1.31,
+   "open_gaps": [
+    "COL-E"
+   ],
+   "last_contact_at": null,
+   "last_contact_outcome": null,
+   "contact_prefs": {
+    "phone": false,
+    "sms": true,
+    "do_not_contact": true
+   },
+   "enrollment_status": "active"
+  },
+  {
+   "member_key": "SYN-M-843302",
+   "first_name": "Pat",
+   "last_name": "Prewitt",
+   "sex": "F",
+   "birth_year": 1978,
+   "preferred_language": "en",
+   "phone": "(612) 555-0122",
+   "care_manager": "Farouk S.",
+   "risk_score": 2.66,
+   "open_gaps": [
+    "COL-E"
+   ],
+   "last_contact_at": "2026-10-29T22:30:00Z",
+   "last_contact_outcome": "no_answer",
+   "contact_prefs": {
+    "phone": true,
+    "sms": false,
+    "do_not_contact": false
+   },
+   "enrollment_status": "active"
+  },
+  {
+   "member_key": "SYN-M-467914",
+   "first_name": "Harold",
+   "last_name": "Kowalczyk",
+   "sex": "F",
+   "birth_year": 1942,
+   "preferred_language": "es",
+   "phone": "(612) 555-0119",
+   "care_manager": "Huang J.",
+   "risk_score": 3.15,
+   "open_gaps": [
+    "BCS-E"
+   ],
+   "last_contact_at": "2026-08-13T20:35:00Z",
+   "last_contact_outcome": "no_answer",
+   "contact_prefs": {
+    "phone": true,
+    "sms": false,
+    "do_not_contact": false
+   },
+   "enrollment_status": "active"
+  },
+  {
+   "member_key": "SYN-M-009875",
+   "first_name": "Irene",
+   "last_name": "Nwosu",
+   "sex": "F",
+   "birth_year": 1980,
+   "preferred_language": "en",
+   "phone": "(612) 555-0193",
+   "care_manager": "Engström K.",
+   "risk_score": 2.32,
+   "open_gaps": [
+    "COL-E"
+   ],
+   "last_contact_at": null,
+   "last_contact_outcome": null,
+   "contact_prefs": {
+    "phone": true,
+    "sms": true,
+    "do_not_contact": false
+   },
+   "enrollment_status": "deceased"
+  },
+  {
+   "member_key": "SYN-M-370293",
+   "first_name": "Patricia",
+   "last_name": "Lomeli",
+   "sex": "F",
+   "birth_year": 1963,
+   "preferred_language": "en",
+   "phone": "(612) 555-0180",
+   "care_manager": "Farouk S.",
+   "risk_score": 1.47,
+   "open_gaps": [
+    "GSD",
+    "BCS-E"
+   ],
+   "last_contact_at": "2026-08-14T19:12:00Z",
+   "last_contact_outcome": "wrong_number",
+   "contact_prefs": {
+    "phone": true,
+    "sms": false,
+    "do_not_contact": false
+   },
+   "enrollment_status": "active"
+  },
+  {
+   "member_key": "SYN-M-599747",
+   "first_name": "Celeste",
+   "last_name": "Whitcomb",
+   "sex": "M",
+   "birth_year": 1961,
+   "preferred_language": "es",
+   "phone": "(612) 555-0190",
+   "care_manager": "Huang J.",
+   "risk_score": 1.93,
+   "open_gaps": [
+    "COL-E"
+   ],
+   "last_contact_at": null,
+   "last_contact_outcome": null,
+   "contact_prefs": {
+    "phone": true,
+    "sms": true,
+    "do_not_contact": false
+   },
+   "enrollment_status": "active"
+  },
+  {
+   "member_key": "SYN-M-603689",
+   "first_name": "Lucia",
+   "last_name": "Fairweather",
+   "sex": "F",
+   "birth_year": 1948,
+   "preferred_language": "en",
+   "phone": "(612) 555-0146",
+   "care_manager": "Engström K.",
+   "risk_score": 1.64,
+   "open_gaps": [
+    "BCS-E"
+   ],
+   "last_contact_at": "2026-09-17T15:58:00Z",
+   "last_contact_outcome": "voicemail",
+   "contact_prefs": {
+    "phone": true,
+    "sms": false,
+    "do_not_contact": false
+   },
+   "enrollment_status": "active"
+  },
+  {
+   "member_key": "SYN-M-064402",
+   "first_name": "Imani",
+   "last_name": "Lomeli",
+   "sex": "F",
+   "birth_year": 1955,
+   "preferred_language": "es",
+   "phone": "(612) 555-0107",
+   "care_manager": "Ito M.",
+   "risk_score": 1.8,
+   "open_gaps": [
+    "BCS-E",
+    "COL-E",
+    "GSD"
+   ],
+   "last_contact_at": "2026-10-26T22:28:00Z",
+   "last_contact_outcome": "reached",
+   "contact_prefs": {
+    "phone": true,
+    "sms": false,
+    "do_not_contact": false
+   },
+   "enrollment_status": "active"
+  },
+  {
+   "member_key": "SYN-M-531483",
+   "first_name": "Hiroshi",
+   "last_name": "Figueroa",
+   "sex": "F",
+   "birth_year": 1951,
+   "preferred_language": "en",
+   "phone": "(612) 555-0170",
+   "care_manager": "Gomez L.",
+   "risk_score": 1.28,
+   "open_gaps": [
+    "GSD"
+   ],
+   "last_contact_at": "2026-09-19T15:36:00Z",
+   "last_contact_outcome": "voicemail",
+   "contact_prefs": {
+    "phone": true,
+    "sms": false,
+    "do_not_contact": false
+   },
+   "enrollment_status": "active"
+  },
+  {
+   "member_key": "SYN-M-429847",
+   "first_name": "Beatriz",
+   "last_name": "Saldana",
+   "sex": "M",
+   "birth_year": 1943,
+   "preferred_language": "es",
+   "phone": "(612) 555-0181",
+   "care_manager": "Gomez L.",
+   "risk_score": 2.32,
+   "open_gaps": [
+    "BCS-E"
+   ],
+   "last_contact_at": "2026-09-08T16:07:00Z",
+   "last_contact_outcome": "wrong_number",
+   "contact_prefs": {
+    "phone": false,
+    "sms": true,
+    "do_not_contact": true
+   },
+   "enrollment_status": "active"
+  },
+  {
+   "member_key": "SYN-M-757740",
+   "first_name": "Kenji",
+   "last_name": "Saldana",
+   "sex": "F",
+   "birth_year": 1960,
+   "preferred_language": "zh",
+   "phone": "(612) 555-0145",
+   "care_manager": "Engström K.",
+   "risk_score": 1.66,
+   "open_gaps": [
+    "COL-E",
+    "BCS-E"
+   ],
+   "last_contact_at": "2026-08-12T17:46:00Z",
+   "last_contact_outcome": "no_answer",
+   "contact_prefs": {
+    "phone": true,
+    "sms": false,
+    "do_not_contact": false
+   },
+   "enrollment_status": "active"
+  },
+  {
+   "member_key": "SYN-M-496756",
+   "first_name": "Vernon",
+   "last_name": "Yarbrough",
+   "sex": "M",
+   "birth_year": 1958,
+   "preferred_language": "en",
+   "phone": "(612) 555-0191",
+   "care_manager": "Ito M.",
+   "risk_score": 1.79,
+   "open_gaps": [
+    "GSD"
+   ],
+   "last_contact_at": "2026-12-02T20:29:00Z",
+   "last_contact_outcome": "voicemail",
+   "contact_prefs": {
+    "phone": true,
+    "sms": false,
+    "do_not_contact": false
+   },
+   "enrollment_status": "active"
+  },
+  {
+   "member_key": "SYN-M-894407",
+   "first_name": "Gloria",
+   "last_name": "Brightman",
+   "sex": "F",
+   "birth_year": 1958,
+   "preferred_language": "en",
+   "phone": "(612) 555-0199",
+   "care_manager": "Engström K.",
+   "risk_score": 3.6,
+   "open_gaps": [
+    "BCS-E"
+   ],
+   "last_contact_at": "2026-10-26T16:54:00Z",
+   "last_contact_outcome": "voicemail",
+   "contact_prefs": {
+    "phone": true,
+    "sms": false,
+    "do_not_contact": false
+   },
+   "enrollment_status": "active"
+  },
+  {
+   "member_key": "SYN-M-259417",
+   "first_name": "Walter",
+   "last_name": "Fairweather",
+   "sex": "M",
+   "birth_year": 1965,
+   "preferred_language": "en",
+   "phone": "(612) 555-0179",
+   "care_manager": "Farouk S.",
+   "risk_score": 1.13,
+   "open_gaps": [
+    "COL-E"
+   ],
+   "last_contact_at": null,
+   "last_contact_outcome": null,
+   "contact_prefs": {
+    "phone": true,
+    "sms": false,
+    "do_not_contact": true
+   },
+   "enrollment_status": "active"
+  },
+  {
+   "member_key": "SYN-M-534621",
+   "first_name": "Desmond",
+   "last_name": "Ashby",
+   "sex": "F",
+   "birth_year": 1950,
+   "preferred_language": "en",
+   "phone": "(612) 555-0116",
+   "care_manager": "Jackson D.",
+   "risk_score": 0.84,
+   "open_gaps": [
+    "BCS-E"
+   ],
+   "last_contact_at": "2026-09-13T18:32:00Z",
+   "last_contact_outcome": "voicemail",
+   "contact_prefs": {
+    "phone": true,
+    "sms": true,
+    "do_not_contact": false
+   },
+   "enrollment_status": "active"
+  },
+  {
+   "member_key": "SYN-M-684733",
+   "first_name": "Rosa",
+   "last_name": "Montalvo",
+   "sex": "F",
+   "birth_year": 1959,
+   "preferred_language": "es",
+   "phone": "(612) 555-0141",
+   "care_manager": "Farouk S.",
+   "risk_score": 3.05,
+   "open_gaps": [
+    "BCS-E",
+    "GSD"
+   ],
+   "last_contact_at": null,
+   "last_contact_outcome": null,
+   "contact_prefs": {
+    "phone": true,
+    "sms": false,
+    "do_not_contact": false
+   },
+   "enrollment_status": "active"
+  },
+  {
+   "member_key": "SYN-M-381554",
+   "first_name": "Margaret",
+   "last_name": "Kowalczyk",
+   "sex": "F",
+   "birth_year": 1946,
+   "preferred_language": "en",
+   "phone": "(612) 555-0175",
+   "care_manager": "Engström K.",
+   "risk_score": 1.1,
+   "open_gaps": [
+    "BCS-E"
+   ],
+   "last_contact_at": "2026-10-31T17:51:00Z",
+   "last_contact_outcome": "no_answer",
+   "contact_prefs": {
+    "phone": true,
+    "sms": false,
+    "do_not_contact": false
+   },
+   "enrollment_status": "active"
+  },
+  {
+   "member_key": "SYN-M-764834",
+   "first_name": "Hiroshi",
+   "last_name": "Ibarra",
+   "sex": "F",
+   "birth_year": 1957,
+   "preferred_language": "en",
+   "phone": "(612) 555-0187",
+   "care_manager": "Huang J.",
+   "risk_score": 1.56,
+   "open_gaps": [
+    "GSD",
+    "BCS-E"
+   ],
+   "last_contact_at": "2026-08-12T16:54:00Z",
+   "last_contact_outcome": "reached",
+   "contact_prefs": {
+    "phone": true,
+    "sms": false,
+    "do_not_contact": false
+   },
+   "enrollment_status": "active"
+  },
+  {
+   "member_key": "SYN-M-434013",
+   "first_name": "Walter",
+   "last_name": "Juarez",
+   "sex": "F",
+   "birth_year": 1979,
+   "preferred_language": "es",
+   "phone": "(612) 555-0142",
+   "care_manager": "Jackson D.",
+   "risk_score": 1.8,
+   "open_gaps": [
+    "GSD",
+    "COL-E"
+   ],
+   "last_contact_at": "2026-08-20T21:07:00Z",
+   "last_contact_outcome": "voicemail",
+   "contact_prefs": {
+    "phone": true,
+    "sms": true,
+    "do_not_contact": false
+   },
+   "enrollment_status": "active"
+  },
+  {
+   "member_key": "SYN-M-393898",
+   "first_name": "Guadalupe",
+   "last_name": "Nakashima",
+   "sex": "F",
+   "birth_year": 1949,
+   "preferred_language": "en",
+   "phone": "(612) 555-0105",
+   "care_manager": "Gomez L.",
+   "risk_score": 2.48,
+   "open_gaps": [
+    "BCS-E"
+   ],
+   "last_contact_at": "2026-10-06T22:13:00Z",
+   "last_contact_outcome": "voicemail",
+   "contact_prefs": {
+    "phone": true,
+    "sms": true,
+    "do_not_contact": false
+   },
+   "enrollment_status": "active"
+  },
+  {
+   "member_key": "SYN-M-257981",
+   "first_name": "Paco",
+   "last_name": "Zamora",
+   "sex": "M",
+   "birth_year": 1966,
+   "preferred_language": "en",
+   "phone": "(612) 555-0183",
+   "care_manager": "Farouk S.",
+   "risk_score": 2.7,
+   "open_gaps": [
+    "GSD"
+   ],
+   "last_contact_at": null,
+   "last_contact_outcome": null,
+   "contact_prefs": {
+    "phone": true,
+    "sms": true,
+    "do_not_contact": false
+   },
+   "enrollment_status": "active"
+  },
+  {
+   "member_key": "SYN-M-269457",
+   "first_name": "Imani",
+   "last_name": "Galvan",
+   "sex": "M",
+   "birth_year": 1971,
+   "preferred_language": "en",
+   "phone": "(612) 555-0163",
+   "care_manager": "Jackson D.",
+   "risk_score": 2.32,
+   "open_gaps": [
+    "COL-E",
+    "GSD"
+   ],
+   "last_contact_at": "2026-11-16T22:47:00Z",
+   "last_contact_outcome": "no_answer",
+   "contact_prefs": {
+    "phone": true,
+    "sms": false,
+    "do_not_contact": false
+   },
+   "enrollment_status": "active"
+  },
+  {
+   "member_key": "SYN-M-469136",
+   "first_name": "Celeste",
+   "last_name": "Gutierrez",
+   "sex": "F",
+   "birth_year": 1961,
+   "preferred_language": "en",
+   "phone": "(612) 555-0175",
+   "care_manager": "Huang J.",
+   "risk_score": 1.44,
+   "open_gaps": [
+    "GSD",
+    "COL-E",
+    "BCS-E"
+   ],
+   "last_contact_at": null,
+   "last_contact_outcome": null,
+   "contact_prefs": {
+    "phone": false,
+    "sms": false,
+    "do_not_contact": true
+   },
+   "enrollment_status": "active"
+  },
+  {
+   "member_key": "SYN-M-891284",
+   "first_name": "Hiroshi",
+   "last_name": "Figueroa",
+   "sex": "F",
+   "birth_year": 1948,
+   "preferred_language": "en",
+   "phone": "(612) 555-0183",
+   "care_manager": "Gomez L.",
+   "risk_score": 1.85,
+   "open_gaps": [
+    "BCS-E"
+   ],
+   "last_contact_at": "2026-09-21T17:19:00Z",
+   "last_contact_outcome": "no_answer",
+   "contact_prefs": {
+    "phone": true,
+    "sms": true,
+    "do_not_contact": false
+   },
+   "enrollment_status": "active"
+  },
+  {
+   "member_key": "SYN-M-229669",
+   "first_name": "Ophelia",
+   "last_name": "Quinones",
+   "sex": "F",
+   "birth_year": 1955,
+   "preferred_language": "en",
+   "phone": "(612) 555-0136",
+   "care_manager": "Gomez L.",
+   "risk_score": 1.69,
+   "open_gaps": [
+    "BCS-E",
+    "COL-E"
+   ],
+   "last_contact_at": null,
+   "last_contact_outcome": null,
+   "contact_prefs": {
+    "phone": true,
+    "sms": false,
+    "do_not_contact": false
+   },
+   "enrollment_status": "active"
+  },
+  {
+   "member_key": "SYN-M-963697",
+   "first_name": "Mei-Ling",
+   "last_name": "Galvan",
+   "sex": "F",
+   "birth_year": 1942,
+   "preferred_language": "zh",
+   "phone": "(612) 555-0189",
+   "care_manager": "Jackson D.",
+   "risk_score": 3.63,
+   "open_gaps": [
+    "BCS-E"
+   ],
+   "last_contact_at": null,
+   "last_contact_outcome": null,
+   "contact_prefs": {
+    "phone": true,
+    "sms": true,
+    "do_not_contact": false
+   },
+   "enrollment_status": "active"
+  },
+  {
+   "member_key": "SYN-M-867939",
+   "first_name": "Stanley",
+   "last_name": "Ellsworth",
+   "sex": "F",
+   "birth_year": 1968,
+   "preferred_language": "en",
+   "phone": "(612) 555-0139",
+   "care_manager": "Ito M.",
+   "risk_score": 3.66,
+   "open_gaps": [
+    "COL-E",
+    "BCS-E"
+   ],
+   "last_contact_at": null,
+   "last_contact_outcome": null,
+   "contact_prefs": {
+    "phone": true,
+    "sms": true,
+    "do_not_contact": false
+   },
+   "enrollment_status": "active"
+  },
+  {
+   "member_key": "SYN-M-098654",
+   "first_name": "Esperanza",
+   "last_name": "Prewitt",
+   "sex": "F",
+   "birth_year": 1952,
+   "preferred_language": "en",
+   "phone": "(612) 555-0134",
+   "care_manager": "Engström K.",
+   "risk_score": 2.04,
+   "open_gaps": [
+    "COL-E",
+    "BCS-E"
+   ],
+   "last_contact_at": "2026-09-05T17:33:00Z",
+   "last_contact_outcome": "reached",
+   "contact_prefs": {
+    "phone": true,
+    "sms": false,
+    "do_not_contact": false
+   },
+   "enrollment_status": "active"
+  },
+  {
+   "member_key": "SYN-M-289890",
+   "first_name": "Michael",
+   "last_name": "Mayfield",
+   "sex": "F",
+   "birth_year": 1971,
+   "preferred_language": "en",
+   "phone": "(612) 555-0188",
+   "care_manager": "Jackson D.",
+   "risk_score": 1.97,
+   "open_gaps": [
+    "GSD",
+    "COL-E"
+   ],
+   "last_contact_at": "2026-11-27T21:39:00Z",
+   "last_contact_outcome": "wrong_number",
+   "contact_prefs": {
+    "phone": true,
+    "sms": false,
+    "do_not_contact": false
+   },
+   "enrollment_status": "active"
+  },
+  {
+   "member_key": "SYN-M-615169",
+   "first_name": "Ophelia",
+   "last_name": "Cordova",
+   "sex": "M",
+   "birth_year": 1974,
+   "preferred_language": "en",
+   "phone": "(612) 555-0181",
+   "care_manager": "Jackson D.",
+   "risk_score": 1.54,
+   "open_gaps": [
+    "GSD",
+    "COL-E"
+   ],
+   "last_contact_at": "2026-09-22T21:19:00Z",
+   "last_contact_outcome": "voicemail",
+   "contact_prefs": {
+    "phone": true,
+    "sms": true,
+    "do_not_contact": false
+   },
+   "enrollment_status": "active"
+  },
+  {
+   "member_key": "SYN-M-211731",
+   "first_name": "Marisol",
+   "last_name": "Ashby",
+   "sex": "M",
+   "birth_year": 1975,
+   "preferred_language": "en",
+   "phone": "(612) 555-0107",
+   "care_manager": "Engström K.",
+   "risk_score": 0.57,
+   "open_gaps": [
+    "COL-E",
+    "GSD"
+   ],
+   "last_contact_at": "2026-11-03T20:31:00Z",
+   "last_contact_outcome": "reached",
+   "contact_prefs": {
+    "phone": true,
+    "sms": false,
+    "do_not_contact": false
+   },
+   "enrollment_status": "active"
+  },
+  {
+   "member_key": "SYN-M-394667",
+   "first_name": "Clifford",
+   "last_name": "Nakashima",
+   "sex": "F",
+   "birth_year": 1979,
+   "preferred_language": "es",
+   "phone": "(612) 555-0171",
+   "care_manager": "Gomez L.",
+   "risk_score": 3.86,
+   "open_gaps": [
+    "COL-E",
+    "GSD"
+   ],
+   "last_contact_at": "2026-09-02T20:14:00Z",
+   "last_contact_outcome": "reached",
+   "contact_prefs": {
+    "phone": true,
+    "sms": true,
+    "do_not_contact": false
+   },
+   "enrollment_status": "active"
+  },
+  {
+   "member_key": "SYN-M-158152",
+   "first_name": "Irene",
+   "last_name": "Hollingsworth",
+   "sex": "F",
+   "birth_year": 1942,
+   "preferred_language": "es",
+   "phone": "(612) 555-0153",
+   "care_manager": "Ito M.",
+   "risk_score": 2.14,
+   "open_gaps": [
+    "BCS-E"
+   ],
+   "last_contact_at": "2026-09-25T17:13:00Z",
+   "last_contact_outcome": "voicemail",
+   "contact_prefs": {
+    "phone": true,
+    "sms": true,
+    "do_not_contact": false
+   },
+   "enrollment_status": "active"
+  },
+  {
+   "member_key": "SYN-M-952411",
+   "first_name": "Jonathan",
+   "last_name": "Underhill",
+   "sex": "F",
+   "birth_year": 1946,
+   "preferred_language": "en",
+   "phone": "(612) 555-0103",
+   "care_manager": "Farouk S.",
+   "risk_score": 2.86,
+   "open_gaps": [
+    "BCS-E"
+   ],
+   "last_contact_at": "2026-10-10T20:22:00Z",
+   "last_contact_outcome": "no_answer",
+   "contact_prefs": {
+    "phone": true,
+    "sms": false,
+    "do_not_contact": false
+   },
+   "enrollment_status": "active"
+  },
+  {
+   "member_key": "SYN-M-257186",
+   "first_name": "Raymond",
+   "last_name": "Bautista",
+   "sex": "F",
+   "birth_year": 1968,
+   "preferred_language": "en",
+   "phone": "(612) 555-0105",
+   "care_manager": "Gomez L.",
+   "risk_score": 1.93,
+   "open_gaps": [
+    "COL-E",
+    "GSD"
+   ],
+   "last_contact_at": "2026-11-27T15:32:00Z",
+   "last_contact_outcome": "voicemail",
+   "contact_prefs": {
+    "phone": true,
+    "sms": true,
+    "do_not_contact": false
+   },
+   "enrollment_status": "active"
+  },
+  {
+   "member_key": "SYN-M-941233",
+   "first_name": "Celeste",
+   "last_name": "Cordova",
+   "sex": "F",
+   "birth_year": 1942,
+   "preferred_language": "en",
+   "phone": "(612) 555-0185",
+   "care_manager": "Engström K.",
+   "risk_score": 1.76,
+   "open_gaps": [
+    "BCS-E"
+   ],
+   "last_contact_at": "2026-11-18T17:08:00Z",
+   "last_contact_outcome": "voicemail",
+   "contact_prefs": {
+    "phone": true,
+    "sms": true,
+    "do_not_contact": false
+   },
+   "enrollment_status": "active"
+  },
+  {
+   "member_key": "SYN-M-263264",
+   "first_name": "Mei-Ling",
+   "last_name": "Brightman",
+   "sex": "F",
+   "birth_year": 1966,
+   "preferred_language": "es",
+   "phone": "(612) 555-0117",
+   "care_manager": "Huang J.",
+   "risk_score": 3.2,
+   "open_gaps": [
+    "COL-E",
+    "GSD",
+    "BCS-E"
+   ],
+   "last_contact_at": "2026-08-14T23:35:00Z",
+   "last_contact_outcome": "voicemail",
+   "contact_prefs": {
+    "phone": true,
+    "sms": false,
+    "do_not_contact": false
+   },
+   "enrollment_status": "active"
+  },
+  {
+   "member_key": "SYN-M-952038",
+   "first_name": "Thanh",
+   "last_name": "Montalvo",
+   "sex": "F",
+   "birth_year": 1966,
+   "preferred_language": "es",
+   "phone": "(612) 555-0194",
+   "care_manager": "Gomez L.",
+   "risk_score": 1.55,
+   "open_gaps": [
+    "GSD",
+    "BCS-E"
+   ],
+   "last_contact_at": "2026-09-13T17:32:00Z",
+   "last_contact_outcome": "reached",
+   "contact_prefs": {
+    "phone": true,
+    "sms": true,
+    "do_not_contact": false
+   },
+   "enrollment_status": "active"
+  },
+  {
+   "member_key": "SYN-M-024923",
+   "first_name": "Thanh",
+   "last_name": "Lomeli",
+   "sex": "M",
+   "birth_year": 1950,
+   "preferred_language": "en",
+   "phone": "(612) 555-0174",
+   "care_manager": "Jackson D.",
+   "risk_score": 3.77,
+   "open_gaps": [
+    "BCS-E"
+   ],
+   "last_contact_at": "2026-10-10T15:26:00Z",
+   "last_contact_outcome": "voicemail",
+   "contact_prefs": {
+    "phone": false,
+    "sms": false,
+    "do_not_contact": true
+   },
+   "enrollment_status": "active"
+  },
+  {
+   "member_key": "SYN-M-309325",
+   "first_name": "Clifford",
+   "last_name": "Fairweather",
+   "sex": "M",
+   "birth_year": 1967,
+   "preferred_language": "es",
+   "phone": "(612) 555-0143",
+   "care_manager": "Farouk S.",
+   "risk_score": 3.73,
+   "open_gaps": [
+    "COL-E",
+    "GSD"
+   ],
+   "last_contact_at": "2026-11-19T21:06:00Z",
+   "last_contact_outcome": "voicemail",
+   "contact_prefs": {
+    "phone": true,
+    "sms": true,
+    "do_not_contact": false
+   },
+   "enrollment_status": "pending"
+  },
+  {
+   "member_key": "SYN-M-371669",
+   "first_name": "Curtis",
+   "last_name": "Oyelaran",
+   "sex": "M",
+   "birth_year": 1942,
+   "preferred_language": "es",
+   "phone": "(612) 555-0192",
+   "care_manager": "Huang J.",
+   "risk_score": 0.66,
+   "open_gaps": [
+    "BCS-E"
+   ],
+   "last_contact_at": "2026-10-11T18:10:00Z",
+   "last_contact_outcome": "no_answer",
+   "contact_prefs": {
+    "phone": true,
+    "sms": true,
+    "do_not_contact": false
+   },
+   "enrollment_status": "active"
+  },
+  {
+   "member_key": "SYN-M-751418",
+   "first_name": "Curtis",
+   "last_name": "Kimura",
+   "sex": "F",
+   "birth_year": 1942,
+   "preferred_language": "en",
+   "phone": "(612) 555-0168",
+   "care_manager": "Ito M.",
+   "risk_score": 3.03,
+   "open_gaps": [
+    "BCS-E"
+   ],
+   "last_contact_at": "2026-09-21T21:47:00Z",
+   "last_contact_outcome": "reached",
+   "contact_prefs": {
+    "phone": true,
+    "sms": false,
+    "do_not_contact": false
+   },
+   "enrollment_status": "active"
+  },
+  {
+   "member_key": "SYN-M-252301",
+   "first_name": "Malik",
+   "last_name": "Montalvo",
+   "sex": "F",
+   "birth_year": 1959,
+   "preferred_language": "en",
+   "phone": "(612) 555-0115",
+   "care_manager": "Huang J.",
+   "risk_score": 1.03,
+   "open_gaps": [
+    "GSD"
+   ],
+   "last_contact_at": "2026-10-07T22:42:00Z",
+   "last_contact_outcome": "wrong_number",
+   "contact_prefs": {
+    "phone": true,
+    "sms": false,
+    "do_not_contact": false
+   },
+   "enrollment_status": "active"
+  },
+  {
+   "member_key": "SYN-M-155614",
+   "first_name": "Gloria",
+   "last_name": "Prewitt",
+   "sex": "F",
+   "birth_year": 1968,
+   "preferred_language": "ht",
+   "phone": "(612) 555-0190",
+   "care_manager": "Gomez L.",
+   "risk_score": 2.15,
+   "open_gaps": [
+    "COL-E",
+    "GSD",
+    "BCS-E"
+   ],
+   "last_contact_at": "2026-08-25T16:35:00Z",
+   "last_contact_outcome": "no_answer",
+   "contact_prefs": {
+    "phone": true,
+    "sms": false,
+    "do_not_contact": false
+   },
+   "enrollment_status": "active"
+  },
+  {
+   "member_key": "SYN-M-029592",
+   "first_name": "Clifford",
+   "last_name": "Nwosu",
+   "sex": "M",
+   "birth_year": 1970,
+   "preferred_language": "en",
+   "phone": "(612) 555-0118",
+   "care_manager": "Ito M.",
+   "risk_score": 1.86,
+   "open_gaps": [
+    "COL-E",
+    "GSD"
+   ],
+   "last_contact_at": null,
+   "last_contact_outcome": null,
+   "contact_prefs": {
+    "phone": false,
+    "sms": false,
+    "do_not_contact": true
+   },
+   "enrollment_status": "active"
+  },
+  {
+   "member_key": "SYN-M-480712",
+   "first_name": "Kenji",
+   "last_name": "Underhill",
+   "sex": "F",
+   "birth_year": 1943,
+   "preferred_language": "es",
+   "phone": "(612) 555-0189",
+   "care_manager": "Engström K.",
+   "risk_score": 2.65,
+   "open_gaps": [
+    "BCS-E"
+   ],
+   "last_contact_at": "2026-10-17T18:56:00Z",
+   "last_contact_outcome": "no_answer",
+   "contact_prefs": {
+    "phone": true,
+    "sms": true,
+    "do_not_contact": false
+   },
+   "enrollment_status": "active"
+  },
+  {
+   "member_key": "SYN-M-332166",
+   "first_name": "Guadalupe",
+   "last_name": "Ibarra",
+   "sex": "M",
+   "birth_year": 1957,
+   "preferred_language": "en",
+   "phone": "(612) 555-0101",
+   "care_manager": "Ito M.",
+   "risk_score": 3.18,
+   "open_gaps": [
+    "GSD"
+   ],
+   "last_contact_at": null,
+   "last_contact_outcome": null,
+   "contact_prefs": {
+    "phone": true,
+    "sms": false,
+    "do_not_contact": false
+   },
+   "enrollment_status": "active"
+  }
+ ]
+}
