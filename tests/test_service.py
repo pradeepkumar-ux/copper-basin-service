@@ -121,3 +121,67 @@ def test_tenant_isolation(client):
     )
     assert client.get("/v1/members/SYN-M-999", headers={"X-Tenant-ID": "aco-alpha"}).status_code == 200
     assert client.get("/v1/members/SYN-M-999", headers={"X-Tenant-ID": "aco-beta"}).status_code == 404
+
+
+def test_helio_sms_export_minimum_necessary_and_strict_exclusions(client):
+    eligible = _sample_member("SYN-M-ELIG", status="active", dnc=False)
+    eligible["contact_prefs"]["sms"] = True
+
+    deceased = _sample_member("SYN-M-DEC", status="deceased", dnc=False)
+    deceased["contact_prefs"]["sms"] = True
+
+    dnc_member = _sample_member("SYN-M-DNC", status="active", dnc=True)
+    dnc_member["contact_prefs"]["sms"] = True
+
+    no_sms = _sample_member("SYN-M-NOSMS", status="active", dnc=False)
+    no_sms["contact_prefs"]["sms"] = False
+
+    wrong_num = _sample_member("SYN-M-WRONG", status="active", dnc=False)
+    wrong_num["contact_prefs"]["sms"] = True
+    wrong_num["last_contact_outcome"] = "wrong_number"
+
+    no_gaps = _sample_member("SYN-M-NOGAP", gaps=[], status="active", dnc=False)
+    no_gaps["contact_prefs"]["sms"] = True
+
+    client.post(
+        "/v1/ingest/members",
+        json={
+            "snapshot_date": "2026-12-10",
+            "data": [eligible, deceased, dnc_member, no_sms, wrong_num, no_gaps],
+        },
+    )
+
+    csv_res = client.get("/v1/exports/helio-sms.csv")
+    assert csv_res.status_code == 200
+    assert csv_res.headers["X-Export-Row-Count"] == "1"
+    assert csv_res.headers["X-Export-Excluded-Count"] == "5"
+
+    lines = csv_res.text.strip().splitlines()
+    assert lines[0] == "member_key,first_name,phone,preferred_language"
+    assert len(lines) == 2
+    assert "SYN-M-ELIG" in lines[1]
+    # Verify clinical/extra PHI fields are absent
+    for forbidden in ["Rivera", "BCS-E", "COL-E", "1965", "Farouk"]:
+        assert forbidden not in csv_res.text
+
+    manifest = client.get("/v1/exports/helio-sms/manifest").json()
+    assert manifest["row_count"] == 1
+    assert manifest["excluded_count"] == 5
+    assert manifest["excluded_breakdown"]["deceased"] == 1
+    assert manifest["excluded_breakdown"]["do_not_contact"] == 1
+    assert manifest["excluded_breakdown"]["sms_not_opted_in"] == 1
+    assert manifest["excluded_breakdown"]["wrong_or_missing_phone"] == 1
+    assert manifest["excluded_breakdown"]["no_open_gaps"] == 1
+
+
+def test_helio_sms_export_feature_flag_and_auth_guard(client, monkeypatch):
+    monkeypatch.setenv("ENABLE_HELIO_SMS_EXPORT", "false")
+    assert client.get("/v1/exports/helio-sms.csv").status_code == 503
+
+    monkeypatch.setenv("ENABLE_HELIO_SMS_EXPORT", "true")
+    monkeypatch.setenv("HELIO_EXPORT_API_KEY", "secret-token")
+    assert client.get("/v1/exports/helio-sms.csv").status_code == 401
+    assert (
+        client.get("/v1/exports/helio-sms.csv", headers={"X-Export-Key": "secret-token"}).status_code
+        == 200
+    )

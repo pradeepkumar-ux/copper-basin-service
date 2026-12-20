@@ -5,9 +5,10 @@ from contextlib import asynccontextmanager
 from typing import Any
 
 from fastapi import FastAPI, Header, HTTPException, Query
-from fastapi.responses import HTMLResponse
+from fastapi.responses import HTMLResponse, Response
 
 from app.db import DB_PATH, db_session, init_db
+from app.export_sms import build_helio_sms_export, render_helio_sms_csv
 from app.ingest import ingest_claims_payload, ingest_members_payload, materialize_golden_member
 from app.logging_cfg import get_logger
 from app.priority import score_member_for_outreach
@@ -36,7 +37,7 @@ async def lifespan(_app: FastAPI):
     yield
 
 
-app = FastAPI(title="Copper Basin Golden Member Service", version="1.0.0", lifespan=lifespan)
+app = FastAPI(title="Copper Basin Golden Member Service", version="1.1.0", lifespan=lifespan)
 
 
 def _load_claims_map(conn, tenant_id: str, member_keys: list[str]) -> dict[str, list[dict[str, Any]]]:
@@ -51,6 +52,25 @@ def _load_claims_map(conn, tenant_id: str, member_keys: list[str]) -> dict[str, 
     for r in rows:
         result.setdefault(r["member_key"], []).append(dict(r))
     return result
+
+
+def _check_helio_export_guard(x_export_key: str | None) -> None:
+    if os.getenv("ENABLE_HELIO_SMS_EXPORT", "true").lower() != "true":
+        raise HTTPException(status_code=503, detail="helio_sms_export_disabled")
+    expected_key = os.getenv("HELIO_EXPORT_API_KEY", "").strip()
+    if expected_key and x_export_key != expected_key:
+        raise HTTPException(status_code=401, detail="invalid_export_key")
+
+
+def _load_all_golden_members(tenant_id: str) -> list[dict[str, Any]]:
+    with db_session() as conn:
+        rows = conn.execute(
+            "SELECT * FROM members WHERE tenant_id = ?",
+            (tenant_id,),
+        ).fetchall()
+        keys = [r["member_key"] for r in rows]
+        claims_map = _load_claims_map(conn, tenant_id, keys)
+    return [materialize_golden_member(dict(r), claims_map.get(r["member_key"], [])) for r in rows]
 
 
 @app.get("/health")
@@ -179,6 +199,49 @@ def care_manager_priority_list(
     }
 
 
+@app.get("/v1/exports/helio-sms.csv")
+def export_helio_sms_csv(
+    x_tenant_id: str = Header(default=DEFAULT_TENANT, alias="X-Tenant-ID"),
+    x_export_key: str | None = Header(default=None, alias="X-Export-Key"),
+):
+    _check_helio_export_guard(x_export_key)
+    members = _load_all_golden_members(x_tenant_id)
+    rows, manifest = build_helio_sms_export(members, tenant_id=x_tenant_id)
+    csv_text = render_helio_sms_csv(rows)
+
+    logger.info(
+        "helio_sms_export_generated",
+        extra={
+            "extra_fields": {
+                "tenant_id": x_tenant_id,
+                "row_count": manifest["row_count"],
+                "excluded_count": manifest["excluded_count"],
+            }
+        },
+    )
+    return Response(
+        content=csv_text,
+        media_type="text/csv; charset=utf-8",
+        headers={
+            "Content-Disposition": f'attachment; filename="helio_sms_{x_tenant_id}.csv"',
+            "X-Export-Row-Count": str(manifest["row_count"]),
+            "X-Export-Excluded-Count": str(manifest["excluded_count"]),
+            "X-Export-Generated-At": manifest["generated_at"],
+        },
+    )
+
+
+@app.get("/v1/exports/helio-sms/manifest")
+def export_helio_sms_manifest(
+    x_tenant_id: str = Header(default=DEFAULT_TENANT, alias="X-Tenant-ID"),
+    x_export_key: str | None = Header(default=None, alias="X-Export-Key"),
+):
+    _check_helio_export_guard(x_export_key)
+    members = _load_all_golden_members(x_tenant_id)
+    _, manifest = build_helio_sms_export(members, tenant_id=x_tenant_id)
+    return manifest
+
+
 @app.get("/v1/status")
 def status_json(x_tenant_id: str = Header(default=DEFAULT_TENANT, alias="X-Tenant-ID")):
     with db_session() as conn:
@@ -218,7 +281,7 @@ def status_view():
     </head><body>
       <h1>Copper Basin — Service Status</h1>
       <p><b>Tenant:</b> {data['tenant_id']} | <b>Golden Members:</b> {data['golden_members']} | <b>Claims:</b> {data['claims_stored']}</p>
-      <p><a href="/docs">OpenAPI Docs</a> | <a href="/health">Health</a> | <a href="/ready">Ready</a> | <a href="/v1/status">JSON Status</a></p>
+      <p><a href="/docs">OpenAPI Docs</a> | <a href="/health">Health</a> | <a href="/ready">Ready</a> | <a href="/v1/status">JSON Status</a> | <a href="/v1/exports/helio-sms.csv">Helio SMS CSV</a> | <a href="/v1/exports/helio-sms/manifest">Export Manifest</a></p>
       <h3>Recent Ingest Runs</h3>
       <table><tr><th>Type</th><th>Source</th><th>Seen</th><th>Applied</th><th>Skipped</th><th>Ingested At</th></tr>{rows_html}</table>
     </body></html>
